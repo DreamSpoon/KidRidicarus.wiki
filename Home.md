@@ -1,10 +1,6 @@
 # Kid Ridicarus Wiki
 
-[[images/mario_01.jpg]]
-
-[[images/maru_mario_01.jpg]]
-
-[[images/samus_01.jpg]]
+[[images/mario_02.jpg]][[images/maru_mario_02.jpg]][[images/samus_02.jpg]]
 
 ## Keyboard Controls
 
