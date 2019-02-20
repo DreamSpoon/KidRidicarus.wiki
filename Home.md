@@ -1,18 +1,6 @@
 # Kid Ridicarus Wiki
 
-## Mashup of Super Mario Bros., Metroid, and Kid Icarus
-
-### Intent:
-
-Mashup the first levels of 3 of my favorite games of the 80s.
-
-Mario will be able to play in his world, in Metroid world and Kid Icarus world. Likewise with Samus and the Kid.
-
-### Current State of Affairs:
-
-* Some Mario, Some Metroid
-
-### Keyboard Controls
+## Keyboard Controls
 
 * I use a custom setup:
 
@@ -38,7 +26,7 @@ Mario will be able to play in his world, in Metroid world and Kid Icarus world. 
  
   * F5 - Decrease forced frame rate
 
-### Process:
+## Process:
 
 * Coding
 
@@ -92,7 +80,7 @@ Mario will be able to play in his world, in Metroid world and Kid Icarus world. 
 
   * Save AVI videos from FCEUX, watch videos with ShotCut to see the action frame by frame
 
-### Coding Resources:
+## Coding Resources:
 
 [LibGDX](libgdx.badlogicgames.com)
 
@@ -112,7 +100,7 @@ Brent Aureli's YouTube series [Creating Super Mario Bros](www.youtube.com/watch?
   
   * Also, I had to modify the output files a bit
 
-### Tools:
+## Tools:
 
 [Eclipse IDE](www.eclipse.org)
 
@@ -140,7 +128,7 @@ Brent Aureli's YouTube series [Creating Super Mario Bros](www.youtube.com/watch?
 
 [The Spriters Resource](www.spriters-resource.com)
 
-### Audio Resources:
+## Audio Resources:
 
 [The Sounds Resource](www.sounds-resource.com)
 
@@ -148,7 +136,7 @@ Brent Aureli's YouTube series [Creating Super Mario Bros](www.youtube.com/watch?
 
 [Metroid (NES) - Sound Effects Collection](https://www.youtube.com/watch?v=9zwzH58y3m4)
 
-### Other:
+## Other:
 
 [SMB Font: Press Start by codeman38 at FontSpace](www.fontspace.com/codeman38/press-start)
 
@@ -158,7 +146,7 @@ Brent Aureli's YouTube series [Creating Super Mario Bros](www.youtube.com/watch?
 
 [Strategy Wiki](www.strategywiki.org)
 
-### Credits:
+## Credits:
 
 I'd like to thank my arms for staying by my side. I'd like to thank my legs for all their support. And I'd like to thank my hands especially - I could always count on my hands.
 
