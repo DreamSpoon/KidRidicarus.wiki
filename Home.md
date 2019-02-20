@@ -2,6 +2,8 @@
 
 [[images/mario_02.jpg]][[images/maru_mario_02.jpg]][[images/samus_02.jpg]]
 
+[YouTube series - how to code this game](http://www.youtube.com/watch?v=3CcPH7jfn6c)
+
 ## Keyboard Controls
 
 * I use a custom setup:
