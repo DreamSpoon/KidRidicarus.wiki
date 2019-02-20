@@ -1,5 +1,11 @@
 # Kid Ridicarus Wiki
 
+[[images/mario_01.jpg]]
+
+[[images/maru_mario_01.jpg]]
+
+[[images/samus_01.jpg]]
+
 ## Keyboard Controls
 
 * I use a custom setup:
