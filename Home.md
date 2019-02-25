@@ -2,7 +2,9 @@
 
 [[images/mario_02.jpg]][[images/maru_mario_02.jpg]][[images/samus_02.jpg]]
 
-[YouTube series - how to code this game](http://www.youtube.com/watch?v=3CcPH7jfn6c&list=PLFZymcc611Sx3OY9cH-Z6OWdRzXCJDSSl)
+[Kid Ridicarus v0.166 Test Play](http://www.youtube.com/watch?v=h36nHBfzdj8&list=PLFZymcc611SyyH-iEgb0F7Rr5-LhO4W59)
+
+[YouTube series - how to code Kid Ridicarus](http://www.youtube.com/watch?v=3CcPH7jfn6c&list=PLFZymcc611Sx3OY9cH-Z6OWdRzXCJDSSl)
 
 ## Keyboard Controls
 
