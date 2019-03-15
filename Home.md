@@ -87,7 +87,7 @@
   * Save AVI videos from FCEUX, watch videos with ShotCut to see the action frame by frame
 
 ## Game Loop Explanation
-(gameloop.md)
+Explanation wiki page [[gameloop/gameloop.md]]
 
 ## Coding Resources:
 
