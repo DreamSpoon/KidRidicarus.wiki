@@ -19,12 +19,9 @@ I. Process contacts
   * prioritize/process and gather information about contact events.
   * only gathering information and not reacting (no changes to body velocity/position/size)
 II. Process move
-  II.i. getNextMoveState function
-    * use information gathered so far to decide next move state and return that state
-    * only local variables can be changed - all class fields, etc. must be treated as final - information is used to decide next state and that's all!
-    * no changes to body velocity/position/size
-  II.ii. switch(nextMoveState) {
-    * use information gathered so far to do stuff - create Box2D bodies, change velocities, create Agents, etc.
+  * use information gathered so far to do stuff - create Box2D bodies, change velocities, create Agents, etc.
+  * all action/interaction type stuff should be accomplished here
+  * for further breakdown, there is a clear delineation between what happens before getNextMoveState (contacts processing may affect result of nextMoveState...) and what happens after getNextMoveState
   III. Process sprite
     * this is not the sprite draw code - this is the setup for the sprite draw code: set sprite position, size, etc.
     * this allows sprite to be drawn once, twice, a hundred times - or never - and the number of times the sprite is drawn does not affect any Agents or Agency in any way whatsoever (although, for information purposes, it might be fun to track how often the sprite is drawn)
