@@ -18,9 +18,9 @@
 
   * D - Move right
 
-  * Left = Run
+  * Down = Run
 
-  * Down = Jump
+  * Right = Jump
   
   * F1  - Show Box2D Debug Renderer
   
