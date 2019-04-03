@@ -6,36 +6,6 @@
 
 [YouTube series - how to code Kid Ridicarus](http://www.youtube.com/watch?v=3CcPH7jfn6c&list=PLFZymcc611Sx3OY9cH-Z6OWdRzXCJDSSl)
 
-## Keyboard Controls
-
-* I use a custom setup:
-
-  * W - Move up
-
-  * A - Move left
-
-  * S - Move down
-
-  * D - Move right
-
-  * Down = Run
-
-  * Right = Jump
-  
-  * F1  - Show Box2D Debug Renderer
-  
-  * F3 - Toggle forced frame rate (world step method is called with delta=1/60th second, step method is called less often, effectively slowing gameplay)
-  
-  * F4 - Increase forced frame rate
- 
-  * F5 - Decrease forced frame rate
-
-  * F6  - Give player a Fireflower  (and change to Mario if needed)
-
-  * F7  - Give player a Energy (and change to Samus if needed)
-
-  * F8  - Give player a Heart (and change to Pit if needed)
-
 ## Process:
 
 * Coding
